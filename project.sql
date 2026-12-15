@@ -10,3 +10,5 @@ CREATE TABLE users (
     role ENUM('customer', 'admin') DEFAULT 'customer',
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+show tables;
+select*from users;
